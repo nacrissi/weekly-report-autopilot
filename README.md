@@ -109,7 +109,7 @@ The Apps Script side needs your own Sheet, Slides template and Drive folder. Ins
 
 This is a from-scratch rebuild of one piece of my work on a retail field-sales program. No employer code or data is in this repo.
 
-The weekly leadership report pulled from 6+ sources: BigQuery, Sheets and internal databases. I built an automation that generates the 11-slide deck in under 5 minutes, replacing a 3+ hour manual build. Across that reporting, recurring errors traced back to unguarded handoffs between the sources. A six-layer verification protocol closed them and cut critical reporting errors about 90%. Every automation wrote raw data and left the math as visible in-cell formulas, so a non-technical reviewer could audit any number by clicking the cell.
+The weekly leadership report pulled from 6+ sources: BigQuery, Sheets and internal databases. I built an automation that generates the 11-slide deck in under 5 minutes, replacing a 3+ hour manual build. Across that reporting, recurring errors traced back to unguarded handoffs between the sources. I built a six-layer verification protocol to stop a bad number before it reaches leadership; the last layer is a human-review queue. Every automation wrote raw data and left the math as visible in-cell formulas, so a non-technical reviewer could audit any number by clicking the cell.
 
 ## License
 
